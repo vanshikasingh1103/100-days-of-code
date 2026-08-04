@@ -21,6 +21,8 @@ elif pepperoni==Y:
     Y=3
     if size==M or L:
         total1=total+Y
+    else:
+        total1=total
     extra_cheese = input("Do you want extra cheese? Y or N: ")
 if extra_cheese==y:
     print("your total bill is",total+y)
