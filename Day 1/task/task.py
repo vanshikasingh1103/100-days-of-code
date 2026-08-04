@@ -1,0 +1,5 @@
+name=input("enter you name:")
+print("Hello"+ " v"+name)
+city=input("enter the name of the city you grew up in:")
+pet=input("enter the name of your pet")
+print("your band name is",city+pet)
