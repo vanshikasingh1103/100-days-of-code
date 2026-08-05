@@ -21,23 +21,22 @@ ____/______/______/______/______/_____"=.o|o_.--""___/______/______/______/____
 *******************************************************************************
 ''')
 print("Welcome to Treasure Island.")
-print("Your mission is to find the treasure.")
-direction=input("choose a direction left or right:")
-if direction=="left":
-    pass
+print("Your mission is to find the treasure")
+choice1=input("choose a direction left or right:")
+if choice1=="left":
+    choice2=input("do want to (wait) for a boat or (swim) in the river")
+    if choice2=="wait":
+       choice3=input("which door colour do you want to choose(blue/yellow/red:")
+       if choice3=="blue":
+           print("you were eaten by beasts----GAME OVER")
+       if choice3=="red":
+           print("you got burned in fire----GAME OVER ")
+       if choice3=="yellow":
+           print("you won ----- CONGRATULATIONS")
+    else:
+        print("you were eaten by a trout----GAME OVER")
 else:
-    print(" you fell into a hole---GAME OVER")
-    exit
-swim=input("do you want to swim or wait:")
-if swim=="wait":
-    pass
-else:
-    print("attacked by a trout---GAME OVER")
-    exit
-door_colour=input("choose a door colour (blue/yellow/red:")
-if door_colour=="blue":
-    print("eaten by ants----GAME OVER")
-elif door_colour=="red":
-    print("burned by fire----GAME OVER")
-else:
-    print("you win ")
+    print("you fell into a hole----GAME OVER")
+
+
+

@@ -1,30 +1,26 @@
-total=0
-Y=0
-y=0
 print("Welcome to Python Pizza Deliveries!")
+TOTAL=0
 S=15
 M=20
 L=25
-size = input("What size pizza do you want? S, M or L: ")
-if size==S:
-   total=S
-elif size==M:
-    total=M
-else:
-    total=L
-pepperoni = input("Do you want pepperoni on your pizza? Y or N: ")
-if pepperoni==Y:
-    Y=2
-    if size==S:
-        total1=total+Y
-elif pepperoni==Y:
-    Y=3
-    if size==M or L:
-        total1=total+Y
+size=input("please enter the size of pizza that you want (S/M/L):")
+add_pepperoni=input("do you want pepperoni(Y/N):")
+if size == "S":
+    if add_pepperoni=="Y":
+        TOTAL=S+2
     else:
-        total1=total
-    extra_cheese = input("Do you want extra cheese? Y or N: ")
-if extra_cheese==y:
-    print("your total bill is",total+y)
+        TOTAL=S
+elif size=="M":
+    if add_pepperoni=="Y":
+        TOTAL=M+3
+    else:
+        TOTAL=M
 else:
-    print("your total bill is",total)
+    if add_pepperoni=="Y":
+        TOTAL=L+3
+    else:
+        TOTAL=L
+extra_cheese=input("do you want extra cheese(y/n):")
+if extra_cheese=="y":
+    TOTAL+=1
+print("Your final bill is: $",TOTAL)
