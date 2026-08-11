@@ -15,15 +15,8 @@ files:
   - name: solution.py
     visible: true
     learner_created: false
-status: Failed
+status: Solved
 feedback:
-  message: "'Welcome to Python Pizza Deliveries!\\nYour final bill is: $25.\\n' !=\
-    \ 'Welcome to Python Pizza Deliveries!\\nYour final bill is: $ 25\\n'"
-  time: "Tue, 11 Aug 2026 14:52:56 UTC"
-  expected: |
-    Welcome to Python Pizza Deliveries!
-    Your final bill is: $25.
-  actual: |
-    Welcome to Python Pizza Deliveries!
-    Your final bill is: $ 25
+  message: Congratulations!
+  time: "Tue, 11 Aug 2026 15:54:14 UTC"
 record: -1
